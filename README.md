@@ -4,6 +4,56 @@ A few-qubit **quantum circuit simulator and noise engine** written in Rust from
 scratch. It has no third-party crates: complex numbers, matrices, eigenvalues,
 random sampling and every export format are implemented in this repository.
 
+## Sample circuits
+
+Qubit 0 is the top wire. `●` is a control, `⊕` is a CX target, and two joined
+`●` are a CZ.
+
+[`circuits/ghz.qc`](circuits/ghz.qc)
+
+```text
+q0: ──[H]──●─────────
+           │
+q1: ───────⊕────●────
+                │
+q2: ────────────⊕────
+```
+
+[`circuits/grover.qc`](circuits/grover.qc)
+
+```text
+q0: ─[H]──●──[H]─[X]──●──[X]─[H]─
+          │           │
+q1: ─[H]──●──[H]─[X]──●──[X]─[H]─
+      oracle └─── diffusion ───┘
+```
+
+## Program diagram
+
+Each arrow means "imports from". The `error` module, shared by `cli`,
+`circuit`, `engine` and `quantum`, is left out for clarity.
+
+```mermaid
+flowchart TD
+    main["main.rs"] --> cli["cli: arguments and files"]
+    cli --> circuit["circuit: model and parser"]
+    cli --> engine["engine: run and sweep"]
+    cli --> report["report: terminal, JSON, CSV, SVG"]
+    cli --> quantum["quantum: gates, states, noise"]
+    report --> engine
+    report --> metrics["metrics: fidelity, purity, entropy"]
+    report --> quantum
+    engine --> circuit
+    engine --> metrics
+    engine --> quantum
+    engine --> sampling["sampling: seeded shots"]
+    circuit --> quantum
+    circuit --> linalg["linalg: complex numbers, matrices, eigenvalues"]
+    metrics --> quantum
+    metrics --> linalg
+    quantum --> linalg
+```
+
 ## Simulations
 
 The images below come from real runs. Charts are SVG files written by the

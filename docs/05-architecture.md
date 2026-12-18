@@ -29,6 +29,10 @@ flowchart TD
     engine --> quantum
     metrics --> quantum
     circuit --> quantum
+    circuit --> linalg
+    metrics --> linalg
+    report --> metrics
+    report --> quantum
     quantum --> linalg
 ```
 
