@@ -85,3 +85,7 @@ cargo clippy --all-targets -- -D warnings
 cargo fmt --check
 python3 scripts/screenshots.py   # regenerate the images
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
