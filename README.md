@@ -28,6 +28,28 @@ q1: ─[H]──●──[H]─[X]──●──[X]─[H]─
       oracle └─── diffusion ───┘
 ```
 
+## Simulations
+
+The images below come from real runs. Charts are SVG files written by the
+simulator; terminal images are its standard output rendered by
+[`scripts/screenshots.py`](scripts/screenshots.py).
+
+### Noisy GHZ state
+
+![Terminal output of a noisy GHZ simulation](assets/terminal-ghz.png)
+
+![Ideal and noisy measurement probabilities of the GHZ circuit](assets/probabilities.svg)
+
+![Fidelity and purity after each gate of the GHZ circuit](assets/metrics.svg)
+
+### Which noise hurts most?
+
+![Final GHZ fidelity against noise strength for five channels](assets/sweep.svg)
+
+### Grover search
+
+![Terminal output of a noisy two-qubit Grover search](assets/terminal-grover.png)
+
 ## Program diagram
 
 Each arrow means "imports from". The `error` module, shared by `cli`,
@@ -53,28 +75,6 @@ flowchart TD
     metrics --> linalg
     quantum --> linalg
 ```
-
-## Simulations
-
-The images below come from real runs. Charts are SVG files written by the
-simulator; terminal images are its standard output rendered by
-[`scripts/screenshots.py`](scripts/screenshots.py).
-
-### Noisy GHZ state
-
-![Terminal output of a noisy GHZ simulation](assets/terminal-ghz.png)
-
-![Ideal and noisy measurement probabilities of the GHZ circuit](assets/probabilities.svg)
-
-![Fidelity and purity after each gate of the GHZ circuit](assets/metrics.svg)
-
-### Which noise hurts most?
-
-![Final GHZ fidelity against noise strength for five channels](assets/sweep.svg)
-
-### Grover search
-
-![Terminal output of a noisy two-qubit Grover search](assets/terminal-grover.png)
 
 ## Quick start
 
