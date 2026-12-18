@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="sans-serif" font-size="12">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="60" y="28" font-size="16" font-weight="bold" fill="#191919">Measurement probabilities</text>
+<rect x="60" y="44" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="77.0" y="54.0" text-anchor="start" fill="#191919">ideal</text>
+<rect x="132.5" y="44" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="149.5" y="54.0" text-anchor="start" fill="#191919">noisy</text>
+<line x1="60" y1="340" x2="740" y2="340" stroke="#e5e5e5"/>
+<text x="52.0" y="344.0" text-anchor="end" fill="#666666">0.00</text>
+<line x1="60" y1="275" x2="740" y2="275" stroke="#e5e5e5"/>
+<text x="52.0" y="279.0" text-anchor="end" fill="#666666">0.25</text>
+<line x1="60" y1="210" x2="740" y2="210" stroke="#e5e5e5"/>
+<text x="52.0" y="214.0" text-anchor="end" fill="#666666">0.50</text>
+<line x1="60" y1="145" x2="740" y2="145" stroke="#e5e5e5"/>
+<text x="52.0" y="149.0" text-anchor="end" fill="#666666">0.75</text>
+<line x1="60" y1="80" x2="740" y2="80" stroke="#e5e5e5"/>
+<text x="52.0" y="84.0" text-anchor="end" fill="#666666">1.00</text>
+<text x="400.0" y="404.0" text-anchor="middle" fill="#666666">basis state</text>
+<path d="M71.8,340v-126.0q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v126.0z" fill="#257de0"/>
+<path d="M103.5,340v-118.5q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v118.5z" fill="#f47230"/>
+<text x="102.5" y="358.0" text-anchor="middle" fill="#191919">000</text>
+<path d="M156.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M188.5,340v-1.0q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v1.0z" fill="#f47230"/>
+<text x="187.5" y="358.0" text-anchor="middle" fill="#191919">001</text>
+<path d="M241.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M273.5,340v-0.0q0,-2.6 2.6,-2.6h24.5q2.6,0 2.6,2.6v0.0z" fill="#f47230"/>
+<text x="272.5" y="358.0" text-anchor="middle" fill="#191919">010</text>
+<path d="M326.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M358.5,340v-0.0q0,-3.6 3.6,-3.6h22.5q3.6,0 3.6,3.6v0.0z" fill="#f47230"/>
+<text x="357.5" y="358.0" text-anchor="middle" fill="#191919">011</text>
+<path d="M411.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M443.5,340v-0.0q0,-2.6 2.6,-2.6h24.5q2.6,0 2.6,2.6v0.0z" fill="#f47230"/>
+<text x="442.5" y="358.0" text-anchor="middle" fill="#191919">100</text>
+<path d="M496.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M528.5,340v-0.0q0,-3.6 3.6,-3.6h22.5q3.6,0 3.6,3.6v0.0z" fill="#f47230"/>
+<text x="527.5" y="358.0" text-anchor="middle" fill="#191919">101</text>
+<path d="M581.8,340v-0.0q0,-0.0 0.0,-0.0h29.7q0.0,0 0.0,0.0v0.0z" fill="#257de0"/>
+<path d="M613.5,340v-0.8q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v0.8z" fill="#f47230"/>
+<text x="612.5" y="358.0" text-anchor="middle" fill="#191919">110</text>
+<path d="M666.8,340v-126.0q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v126.0z" fill="#257de0"/>
+<path d="M698.5,340v-111.3q0,-4.0 4.0,-4.0h21.7q4.0,0 4.0,4.0v111.3z" fill="#f47230"/>
+<text x="697.5" y="358.0" text-anchor="middle" fill="#191919">111</text>
+</svg>
