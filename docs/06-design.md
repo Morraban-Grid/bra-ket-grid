@@ -17,7 +17,7 @@ classDiagram
     }
     class Operation {
         label: String
-        gate: Gate
+        matrix: Matrix
         qubits: Vec~usize~
     }
     class StateVector {

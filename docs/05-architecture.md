@@ -21,6 +21,7 @@ flowchart TD
     cli --> engine
     cli --> circuit
     cli --> report
+    cli --> quantum
     report --> engine
     engine --> circuit
     engine --> metrics

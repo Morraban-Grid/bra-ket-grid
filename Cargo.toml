@@ -1,0 +1,9 @@
+[package]
+name = "bra-ket-grid"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Few-qubit quantum simulator and noise engine with explicit linear algebra"
+repository = "https://github.com/Morraban-Grid/bra-ket-grid"
+
+[dependencies]
